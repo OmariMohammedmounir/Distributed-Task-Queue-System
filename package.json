@@ -1,0 +1,19 @@
+{
+  "name": "distributed-queue",
+  "version": "1.0.0",
+  "description": "Distributed task queue system using Node.js, Redis, and Docker",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start:producer": "node producer/server.js",
+    "start:worker": "node worker/worker.js"
+  },
+  "keywords": ["queue", "redis", "bullmq", "distributed-system"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "bullmq": "^5.71.0",
+    "express": "^5.2.1",
+    "ioredis": "^5.10.0"
+  }
+}
